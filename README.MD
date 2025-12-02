@@ -13,3 +13,5 @@ AI_MEMORY_TURNS=6
 - Interactive chat: `mindlink chat`
 - Global memory (not project specific): `mindlink --no-project-memory --prompt "..."`
 - Memory ops: `mindlink memory-show [N]` | `mindlink memory-clear`
+
+Visit https://www.idarti.com
